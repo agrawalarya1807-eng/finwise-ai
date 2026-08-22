@@ -1,0 +1,24 @@
+{
+  "features": [
+    "income",
+    "essential_expenses",
+    "lifestyle_expenses",
+    "monthly_savings",
+    "current_savings",
+    "credit_card_debt",
+    "credit_limit",
+    "credit_card_interest",
+    "loan_balance",
+    "loan_interest",
+    "emi",
+    "savings_rate",
+    "expense_ratio",
+    "debt_to_income",
+    "credit_utilization",
+    "emergency_months",
+    "cash_surplus_ratio"
+  ],
+  "accuracy": 0.925,
+  "roc_auc": 0.984,
+  "algorithm": "XGBoost"
+}

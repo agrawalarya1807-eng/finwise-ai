@@ -1,0 +1,51 @@
+# FINWISE FINANCIAL EDUCATION KNOWLEDGE BASE
+
+## TOPIC: EMERGENCY FUNDS & LIQUIDITY
+An emergency fund is a dedicated cash reserve set aside to cover unexpected life expenses such as medical emergencies, essential car or home repairs, or sudden job loss.
+Standard financial planning recommends keeping 3 to 6 months of essential living expenses (rent, utilities, groceries, insurance) in liquid, accessible accounts such as high-yield savings accounts or sweep-in fixed deposits.
+Without an emergency cushion, even minor unexpected expenses force individuals to rely on high-interest revolving credit or personal loans, triggering compounding debt cycles.
+
+## TOPIC: SAVINGS RATE & WEALTH CREATION
+The savings rate is the percentage of monthly take-home income directed into savings and investments.
+Under the 50/30/20 budgeting rule:
+- 50% of income is allocated to essential Needs (housing, utilities, groceries)
+- 30% is allocated to discretionary Wants (dining, entertainment, hobbies)
+- 20% is allocated to Savings and Debt reduction.
+Maintaining a savings rate of 15% to 25% or higher significantly improves financial resilience, safeguards against inflation, and harnesses compounding growth through systematic investment plans (SIPs).
+
+## TOPIC: CREDIT UTILIZATION RATIO
+Credit utilization is the ratio of revolving credit card debt to the total credit limit, expressed as a percentage.
+Maintaining credit utilization below 30% is standard financial best practice.
+Utilization above 50% substantially damages credit scores, signals credit hunger to lenders, and increases financial vulnerability.
+Paying off credit card balances in full before the billing due date avoids interest and maximizes credit health.
+
+## TOPIC: DEBT MANAGEMENT — DEBT AVALANCHE STRATEGY
+The Debt Avalanche strategy prioritizes repaying debts in order of the highest Annual Percentage Rate (APR) to the lowest APR, while continuing minimum required payments on all other obligations.
+By targeting the most expensive debt first (such as credit cards with 36%–42% APR) and rolling that payment into the next highest debt (such as personal loans at 12%–16%), borrowers mathematically minimize total interest paid and accelerate their debt-free date.
+This is the most cost-effective and mathematically optimal debt reduction method.
+
+## TOPIC: DEBT MANAGEMENT — DEBT SNOWBALL STRATEGY
+The Debt Snowball strategy prioritizes repaying debts from the smallest balance to the largest balance regardless of interest rate.
+While mathematically more expensive than the Debt Avalanche, it provides quick psychological wins and behavioral momentum as smaller balances are eliminated early.
+
+## TOPIC: RESPONSIBLE CREDIT CARD USAGE & COMPOUND INTEREST
+Credit cards are revolving credit instruments where carrying an unpaid balance incurs severe interest charges, often ranging from 36% to 45% APR compounded daily or monthly.
+Paying only the "Minimum Amount Due" (typically 5% of the balance) prolongs debt for years and multiplies the total repayment costหลาย times over.
+Borrowers should prioritize clearing revolving credit card balances ahead of any other low-cost secured loans.
+
+## TOPIC: EMI MANAGEMENT & DEBT-TO-INCOME (DTI)
+The Debt-to-Income (DTI) ratio compares monthly debt servicing obligations (EMIs) to total monthly income.
+A healthy DTI ratio is below 20% to 30%.
+A DTI ratio exceeding 40% creates extreme cash flow rigidity, leaving little buffer for emergencies and severely limiting loan eligibility for major assets like home mortgages.
+
+## TOPIC: CASH FLOW MANAGEMENT & SURPLUS OPTIMIZATION
+Monthly cash surplus is the remaining discretionary income after paying essential living expenses, lifestyle costs, and debt obligations (Surplus = Income - Essentials - Lifestyle - EMIs).
+A positive cash surplus is essential for building wealth and accelerating debt repayment.
+If cash flow is negative (cash deficit), the immediate priority must be stabilizing cash flow by trimming discretionary lifestyle spending before taking on any new commitments or large purchases.
+
+## TOPIC: AFFORDABILITY & DISCRETIONARY PURCHASES
+When evaluating large discretionary purchases (such as electronics, luxury vacations, or gadgets):
+1. The purchase should never be funded via revolving credit card debt if existing high-interest debt is present.
+2. The purchase should not reduce the emergency fund below the 3-month threshold.
+3. If financing via EMI is required, the resulting total monthly EMI burden should stay well below 30% of income.
+If a user is currently carrying high-interest debt (>25% APR) or has less than 3 months of emergency buffer, large non-essential purchases should be deferred until debt is cleared.
